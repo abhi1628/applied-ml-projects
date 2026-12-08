@@ -1,4 +1,4 @@
-# DS-ML-Projects
+# Applied ML Projects
 
 Data science and machine learning projects in Python, from a first k-nearest-neighbours classifier to churn modelling, text classification, clustering and time-series forecasting. Each project is a self-contained folder with a notebook, a README and the figures it produces. Every notebook runs top to bottom and downloads its own data.
 
@@ -47,8 +47,8 @@ Short notebooks from when this repository started, kept as reference.
 Python 3.11 or newer.
 
 ```
-git clone https://github.com/abhi1628/DS-ML-Projects.git
-cd DS-ML-Projects
+git clone https://github.com/abhi1628/applied-ml-projects.git
+cd applied-ml-projects
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
