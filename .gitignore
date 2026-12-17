@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets are downloaded by each notebook on first run.
+# The IMDb file is the exception: Kaggle requires a login to download it.
+projects/*/data/*
+!projects/imdb-india-movie-ratings/data/IMDb Movies India.csv
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
