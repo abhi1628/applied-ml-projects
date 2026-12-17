@@ -1,6 +1,6 @@
 # Applied ML Projects
 
-Data science and machine learning projects in Python, from a first k-nearest-neighbours classifier to churn modelling, text classification, clustering and time-series forecasting. Each project is a self-contained folder with a notebook, a README and the figures it produces. Every notebook runs top to bottom and downloads its own data.
+Data science and machine learning projects in Python, from a first k-nearest-neighbours classifier to churn modelling, text classification, clustering, time-series forecasting and a small image CNN. Each project is a self-contained folder with a notebook, a README and the figures it produces. Every notebook runs top to bottom and downloads its own data.
 
 ## Projects
 
@@ -13,6 +13,7 @@ Data science and machine learning projects in Python, from a first k-nearest-nei
 | [SMS spam detection](projects/sms-spam-detection) | Text classification | UCI SMS Spam Collection, 5,574 messages | TF-IDF, character n-grams, Naive Bayes, linear SVM | Spam precision 0.984, recall 0.931 |
 | [Mall customer segmentation](projects/mall-customer-segmentation) | Clustering | Mall Customers, 200 members | k-means, Gaussian mixture, Ward; silhouette and ARI | 6 segments, silhouette 0.43, ARI 0.88 vs Ward |
 | [Airline passenger forecasting](projects/airline-passenger-forecasting) | Time-series forecasting | Box-Jenkins airline series, 1949-1960 | Seasonal naive, Holt-Winters, SARIMA | 24-month MAPE 8.0% (naive baseline 15.5%) |
+| [Plant disease classification](projects/plant-disease-classification) | Image classification | PlantVillage, 1,652 leaf photos, 6 classes | CNN in Keras, optimizer and loss comparison over 3 seeds, leaf-level split | Accuracy 0.997 (1 error in 331); a colour-histogram baseline matches it |
 | [Image steganography](projects/image-steganography) | Image processing | scikit-learn sample image | LSB embedding in NumPy, PSNR | 102 KB capacity in a 640×427 image, PSNR 54 dB at half capacity |
 | [Pizza shop chatbot](projects/pizza-chatbot) | Intent classification | 15 hand-written intents | Bag of words, Naive Bayes, confidence fallback | Command-line bot plus failure analysis |
 | [Wind speed from a weather API](projects/weather-api-wind-speed) | Data collection | OpenWeatherMap API | REST requests, pandas, random forest | API workflow demo (needs a free API key) |
@@ -52,12 +53,13 @@ cd applied-ml-projects
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+pip install tensorflow           # only for plant-disease-classification
 jupyter lab
 ```
 
 Open a notebook from its own project folder so relative paths resolve. Each notebook downloads its dataset into `data/` next to it the first time it runs. The IMDb dataset is committed because Kaggle requires a login to download it.
 
-All splits and models use `random_state=42`. The committed outputs were produced with Python 3.13, NumPy 2.5, pandas 3.1, scikit-learn 1.9, XGBoost 3.4, LightGBM 4.7 and statsmodels 0.15. Other versions should give the same conclusions with small differences in the last decimal places.
+All splits and models use `random_state=42`. The committed outputs were produced with Python 3.13, NumPy 2.5, pandas 3.1, scikit-learn 1.9, XGBoost 3.4, LightGBM 4.7, statsmodels 0.15 and TensorFlow 2.22 (Keras 3.16). Other versions should give the same conclusions with small differences in the last decimal places.
 
 ## License
 
